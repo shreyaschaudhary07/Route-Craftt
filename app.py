@@ -447,11 +447,14 @@ def create_app() -> Flask:
         )
         return redirect(maps_url)
 
+
     return app
+
+
+app = create_app()
 
 
 if __name__ == "__main__":
     # For development use only. In production, use a WSGI server.
-    app = create_app()
     app.run(debug=True, use_reloader=True)
 
